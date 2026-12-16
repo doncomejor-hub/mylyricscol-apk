@@ -1,1 +1,1 @@
-APK de My Lyrics Col
+APK de Lirikap
